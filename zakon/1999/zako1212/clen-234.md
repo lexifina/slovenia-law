@@ -1,0 +1,3 @@
+# 234. člen
+
+Priča ne sme zaradi nevarnosti pred kakšno premoženjsko škodo odreči pričanja o pravnih poslih, pri katerih je bila navzoča kot povabljena priča, o dejanjih, ki jih je glede spornega razmerja opravila kot pravni prednik ali zastopnik katere od strank, o dejstvih, ki se nanašajo na premoženjska razmerja, vezana na rodbinsko ali zakonsko zvezo oziroma drugo življenjsko skupnost, ki je po predpisih, ki urejajo zakonsko zvezo, z njo izenačena, o dejstvih, ki se nanašajo na rojstvo, sklenitev zakonske zveze ali smrt, kakor tudi tedaj, kadar mora na podlagi posebnih predpisov vložiti prijavo ali dati izjavo.
