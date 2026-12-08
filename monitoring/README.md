@@ -6,19 +6,20 @@
 
 Kako global-law spremlja vse države: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Ta stran je enaka, omejena na eno državo (Slovenija): vsako branje uradnega vira, kdaj je bilo in kaj je iz njega nastalo (dodani, spremenjeni in odstranjeni predpisi). Strojno berljiva oblika je [data/checks/](../data/checks/) (JSON Lines, shema `lexifina-check/1`), v `git log` so to commiti `Kind: check`, po mesecih pa v [checks/](checks/).
 
-**Zadnje preverjanje:** 2026-12-07 05:29 UTC, PISRS: Register predpisov in Uradni list RS: prebranih naslovov 67; dodanih 0, spremenjenih 0, odstranjenih 0; brez sprememb; neobjavljenih 31, od tega brez razloga 0. Opozorila: `publish-lag`.
+**Zadnje preverjanje:** 2026-12-08 05:30 UTC, PISRS: Register predpisov in Uradni list RS: prebranih naslovov 67; dodanih 0, spremenjenih 0, odstranjenih 0; brez sprememb; neobjavljenih 31, od tega brez razloga 0. Opozorila: `publish-lag`.
 
 ## Viri
 
 | Vir | Mape | Kako pogosto | Zadnje uspešno preverjanje | Zadnji izid | Stanje |
 | --- | --- | --- | --- | --- | --- |
-| [PISRS: Register predpisov in Uradni list RS](https://pisrs.si) | `ustava/`, `zakon/`, `uredba/`, `pravilnik/`, `sklep/` | dnevno | 2026-12-07 05:29 UTC | brez sprememb | spremljan: PISRS celoten register navaja le prek API za razvijalce, ki zahteva ključ; tu se bere vmesnik za njegovo spletno stranjo, ena zahteva na 2 sekundi |
+| [PISRS: Register predpisov in Uradni list RS](https://pisrs.si) | `ustava/`, `zakon/`, `uredba/`, `pravilnik/`, `sklep/` | dnevno | 2026-12-08 05:30 UTC | brez sprememb | spremljan: PISRS celoten register navaja le prek API za razvijalce, ki zahteva ključ; tu se bere vmesnik za njegovo spletno stranjo, ena zahteva na 2 sekundi |
 | [Uradni list RS: spletišče Uradnega lista (uradni-list.si)](https://www.uradni-list.si) |  | — | — | — | zaprt vir: hrani izdaje do 28. februarja 2026; poznejše izdaje so objavljene v PISRS, ki se bere zgoraj |
 
 ## Zadnjih 30 dni
 
 | Začetek (UTC) | Vir | Prebrano | Dodano | Spremenjeno | Odstranjeno | Neobjavljeno (brez razloga) | Izid | Commiti |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:28](checks/2026-12.md#si-pisrs-20261208t052818z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | brez sprememb `publish-lag` | — |
 | [2026-12-07 05:27](checks/2026-12.md#si-pisrs-20261207t052730z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | brez sprememb `publish-lag` | — |
 | [2026-12-06 05:39](checks/2026-12.md#si-pisrs-20261206t053909z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | brez sprememb `publish-lag` | — |
 | [2026-12-05 05:25](checks/2026-12.md#si-pisrs-20261205t052527z) | pisrs | 68 | 0 | 0 | 0 | 30 (0) | brez sprememb `publish-lag` | — |
