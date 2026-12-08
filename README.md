@@ -11,7 +11,7 @@ Pravo Slovenije kot zgodovina git: ena datoteka za vsako določbo, en commit za 
 
 Del projekta [lexifina/global-law](https://github.com/lexifina/global-law), enotne zgodovine git za pravo vseh držav: to je slovensko državno pravo, ki ga global-law bere na poti `slovenia/national/acts/`.
 
-**Kaj vsebuje zdaj:** Ustavo in Zakon o volitvah v državni zbor z vsemi različicami (vsak po 13); 1.850 drugih predpisov iz registra PIS (vsi razen treh so zakoni) s 3.044 različicami, med njimi 742 predpisov, ki so medtem prenehali veljati, in 958 novel; ter 1.971 drugih veljavnih predpisov (1.954 zakonov in 17 uredb), vsakega le v trenutnem besedilu. [`registry/ACTS.md`](registry/ACTS.md) navaja 1.850 predpisov po vrstah, [`data/veljavni-predpisi.csv`](data/veljavni-predpisi.csv) 1.971 veljavnih, [`akti.csv`](akti.csv) pa akte, iz katerih izhaja vsaka različica prvih dveh.
+**Kaj vsebuje zdaj:** Ustavo in Zakon o volitvah v državni zbor z vsemi različicami (vsak po 13); 1.850 drugih predpisov iz registra PIS (vsi razen treh so zakoni) s 3.044 različicami, med njimi 742 predpisov, ki so medtem prenehali veljati, in 958 novel; ter 1.973 drugih veljavnih predpisov (1.956 zakonov in 17 uredb), vsakega le v trenutnem besedilu. [`registry/ACTS.md`](registry/ACTS.md) navaja 1.850 predpisov po vrstah, [`data/veljavni-predpisi.csv`](data/veljavni-predpisi.csv) 1.971 veljavnih, [`akti.csv`](akti.csv) pa akte, iz katerih izhaja vsaka različica prvih dveh.
 
 Vsak predpis je v `<vrsta>/<leto>/<id PIS>/`, z eno datoteko za vsak člen (`ustava/1991/usta1/clen-068.md` je 68. člen Ustave Republike Slovenije; `zakon/2013/zako5944/` je Zakon o delovnih razmerjih, ZDR-1). Do 10. novembra 2026 je imela večina map ime po kratici predpisa (`urs/`); [`data/paths.json`](data/paths.json) vsako poveže z njeno mapo, `git log --follow` pa datoteki sledi tudi čez premik.
 
@@ -65,7 +65,7 @@ Vsaka sprememba je pripisana predpisu, ki jo je uvedel, kot ga navaja PIS (`Urad
 
 ## Česa ne prikazuje
 
-- **Prejšnjih različic 1.971 veljavnih predpisov**, ki so tu v trenutnem besedilu; dodane bodo pred njim, ne da bi se zgodovina prepisala.
+- **Prejšnjih različic 1.973 veljavnih predpisov**, ki so tu v trenutnem besedilu; dodane bodo pred njim, ne da bi se zgodovina prepisala.
 - **Podzakonskih in lokalnih predpisov, sodne prakse in prava EU.** Razen 20 uredb in drugih izvršilnih predpisov zapis vsebuje le zakone.
 - **Predpisa, ki je razveljavil drug predpis.** Ob prenehanju veljavnosti se besedilo predpisa odstrani na dan, ki ga PIS navaja kot konec veljavnosti, s commitom avtorja PIS, ne predpisa, ki ga je razveljavil.
 - **Odločb Ustavnega sodišča**, ki določbo razglasijo za neustavno, ne da bi spremenile njeno besedilo; PIS jih zabeleži v registru, ne v besedilu.

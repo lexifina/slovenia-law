@@ -11,7 +11,7 @@ The law of Slovenia as a git history: one file per provision, one commit per ver
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Slovenia's national law, which global-law reads at `slovenia/national/acts/`.
 
-**What is in it now:** the Constitution and the National Assembly Elections Act with every version (13 each); 1,850 further acts from PIS's register (all but three of them laws) with 3,044 versions, among them 742 acts since repealed and 958 amending acts; and 1,971 more acts in force (1,954 laws and 17 decrees), each in its current text only. [`registry/ACTS.md`](registry/ACTS.md) lists the 1,850 acts by kind, [`data/veljavni-predpisi.csv`](data/veljavni-predpisi.csv) the 1,971 in force, and [`akti.csv`](akti.csv) the acts behind every version of the first two.
+**What is in it now:** the Constitution and the National Assembly Elections Act with every version (13 each); 1,850 further acts from PIS's register (all but three of them laws) with 3,044 versions, among them 742 acts since repealed and 958 amending acts; and 1,973 more acts in force (1,956 laws and 17 decrees), each in its current text only. [`registry/ACTS.md`](registry/ACTS.md) lists the 1,850 acts by kind, [`data/veljavni-predpisi.csv`](data/veljavni-predpisi.csv) the 1,971 in force, and [`akti.csv`](akti.csv) the acts behind every version of the first two.
 
 Each act is in `<kind>/<year>/<PIS id>/`, one file per article (`ustava/1991/usta1/clen-068.md` is Article 68 of the Ustava Republike Slovenije, the Constitution; `zakon/2013/zako5944/` is the Zakon o delovnih razmerjih, ZDR-1, the Employment Relationships Act). Until 10 November 2026 most folders had the act's short name (`urs/`); [`data/paths.json`](data/paths.json) maps each to its folder, and `git log --follow` follows a file across the move.
 
@@ -65,7 +65,7 @@ Each change is credited to the act that made it, as PIS cites it (`Uradni list R
 
 ## What it does not show
 
-- **Earlier versions of the 1,971 acts in force** held in their current text; they are to be added behind it without rewriting history.
+- **Earlier versions of the 1,973 acts in force** held in their current text; they are to be added behind it without rewriting history.
 - **Regulations, local acts, case law and EU law.** Apart from 20 decrees and other executive acts, the record holds laws only.
 - **Which act repealed an act.** A repeal removes the act's text on the day PIS gives as the end of its validity, in a commit by PIS, not by the repealing act.
 - **Constitutional Court decisions** that declare a provision unconstitutional without changing its words; PIS records them in its register, not in the text.
