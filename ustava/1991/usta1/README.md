@@ -185,3 +185,5 @@ URS · Uradni list RS, št. 33/91-I · <https://pisrs.si/pregledPredpisa?id=USTA
 | 172. člen | [clen-172.md](clen-172.md) | 2 | 2021-06-04 |
 | 173. člen | [clen-173.md](clen-173.md) | 2 | 2021-06-04 |
 | 174. člen | [clen-174.md](clen-174.md) | 2 | 2021-06-04 |
+
+notes.json: PIS notes (the acts the consolidated text comprises, its notice) and why uvod.md and koncne/ are held; see tools/constitution/append.py.
