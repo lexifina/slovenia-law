@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### PISRS: Register of regulations and the Uradni list RS · `slovenia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-11 05:28 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-12 05:26 UTC**.
 - Acts held here: 3 827; current at the source: 3 820; changed at the source since the version held here: 7; no longer at the source: 0.
 - Compared with the source in this read: 60 of the 3 827 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 31 (changed at the source since the version held here: 6, the source has not published its text yet: 1, new at the source, not published here yet: 20, in force later: 4); with no reason: 0.
