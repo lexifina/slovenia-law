@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:26:03Z",
+ "generated": "2026-12-14T05:24:10Z",
  "latest": {
   "pisrs|slovenia/national/acts": {
    "attempt": 1,
@@ -16,19 +16,19 @@
     "repo": 1985,
     "source_in_scope": 2080
    },
-   "check_id": "si-pisrs-20261213T052343Z",
+   "check_id": "si-pisrs-20261214T052150Z",
    "commits": null,
    "corpus": "slovenia/national/acts",
    "error": null,
-   "finished": "2026-12-13T05:26:01Z",
+   "finished": "2026-12-14T05:24:08Z",
    "flags": [
     {
-     "detail": "25 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "26 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
    "gap": 31,
-   "note": "at the source: PIS counts 2080 laws in force (16 constitutional acts, 791 laws, 1273 ratifying laws); here: 1985 laws in force that are not amending acts (all 3827 acts held, amending acts, repealed acts and 20 executive acts included); gazette window 2026-01-06..2026-12-11 (221 days with an issue, 3057 acts): 104 laws and constitutional acts (24 held, 56 amending acts of acts held here, counted on those acts, 4 in force later, 20 in force and not here); not law here and not counted as gaps (README: regulations and local acts are outside this repository): 2953 other acts (1706 local communities, 308 SKLE, 218 PRAV, 184 AKT, 172 URED, 140 holders of public authority, 135 ODLO, 32 ODRE, 23 KOLP, 9 ODLU, 7 NAVO, 6 NAZN, 4 UKAZ, 2 PLAN, 2 MP_ODLO, 2 TARI, 1 MERI, 1 STRA, 1 MP_PRAV); register entries read this check: 60; acts held here read at least once: 1319 of 3827; the window reaches back 15 more days a check, to 2026-01-01; laws at PIS published before the window and not held here are not listed: PIS's full list of the register needs its developer API key",
+   "note": "at the source: PIS counts 2080 laws in force (16 constitutional acts, 791 laws, 1273 ratifying laws); here: 1985 laws in force that are not amending acts (all 3827 acts held, amending acts, repealed acts and 20 executive acts included); gazette window 2026-01-06..2026-12-11 (221 days with an issue, 3057 acts): 104 laws and constitutional acts (24 held, 56 amending acts of acts held here, counted on those acts, 4 in force later, 20 in force and not here); not law here and not counted as gaps (README: regulations and local acts are outside this repository): 2953 other acts (1706 local communities, 308 SKLE, 218 PRAV, 184 AKT, 172 URED, 140 holders of public authority, 135 ODLO, 32 ODRE, 23 KOLP, 9 ODLU, 7 NAVO, 6 NAZN, 4 UKAZ, 2 PLAN, 2 MP_ODLO, 2 TARI, 1 MERI, 1 STRA, 1 MP_PRAV); register entries read this check: 60; acts held here read at least once: 1379 of 3827; the window reaches back 15 more days a check, to 2026-01-01; laws at PIS published before the window and not held here are not listed: PIS's full list of the register needs its developer API key",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -45,7 +45,7 @@
    },
    "snapshot": "2026-12-11",
    "source": "pisrs",
-   "started": "2026-12-13T05:23:43Z",
+   "started": "2026-12-14T05:21:50Z",
    "unexplained": 0,
    "verify": null
   }
