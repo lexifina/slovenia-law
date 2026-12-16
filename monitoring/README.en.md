@@ -6,19 +6,20 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Slovenia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 05:23 UTC, PISRS: Register of regulations and the Uradni list RS: 67 addresses read; 0 added, 0 changed, 0 removed; no change; 31 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-16 05:17 UTC, PISRS: Register of regulations and the Uradni list RS: 67 addresses read; 0 added, 0 changed, 0 removed; no change; 31 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [PISRS: Register of regulations and the Uradni list RS](https://pisrs.si) | `ustava/`, `zakon/`, `uredba/`, `pravilnik/`, `sklep/` | daily | 2026-12-15 05:23 UTC | no change | watched: PISRS lists its whole register only through its developer API, which needs a key; this reads the interface behind its website, one request every 2 seconds |
+| [PISRS: Register of regulations and the Uradni list RS](https://pisrs.si) | `ustava/`, `zakon/`, `uredba/`, `pravilnik/`, `sklep/` | daily | 2026-12-16 05:17 UTC | no change | watched: PISRS lists its whole register only through its developer API, which needs a key; this reads the interface behind its website, one request every 2 seconds |
 | [Uradni list RS: the gazette's own site (uradni-list.si)](https://www.uradni-list.si) |  | — | — | — | closed source: it holds the issues to 28 February 2026; later issues are published on PISRS, read above |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 05:15](checks/2026-12.md#si-pisrs-20261216t051533z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | no change `publish-lag` | — |
 | [2026-12-15 05:20](checks/2026-12.md#si-pisrs-20261215t052050z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | no change `publish-lag` | — |
 | [2026-12-14 05:21](checks/2026-12.md#si-pisrs-20261214t052150z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | no change `publish-lag` | — |
 | [2026-12-13 05:23](checks/2026-12.md#si-pisrs-20261213t052343z) | pisrs | 67 | 0 | 0 | 0 | 31 (0) | no change `publish-lag` | — |
