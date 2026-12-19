@@ -15,6 +15,8 @@ import re
 import subprocess
 import sys
 
+import corrections_reader as cr
+
 
 def git(*args: str) -> str:
     return subprocess.run(['git', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
@@ -45,9 +47,13 @@ def file_for(key: str) -> str:
 def commit_on(day: str, act: str) -> str:
     branch = 'prihodnje' if day > dt.date.today().isoformat() and git('branch', '--list', 'prihodnje').strip() else 'main'
     out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', f'{act}/')
+    # a later `Redates: <commit> <day>` line by Lexifina gives the day of a commit whose own trailer git does not read
+    cr.REF = branch
+    skip = cr.skip()
     for line in out.splitlines():
         h, _, d = line.partition('\t')
-        if d.strip() and d.strip() <= day:
+        d = cr.day_of(h, d.strip())
+        if h not in skip and d and d <= day:
             return h
     return ''
 
