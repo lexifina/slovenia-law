@@ -8,7 +8,7 @@ Kako global-law meri ažurnost vseh držav: [global-law FRESHNESS.md](https://gi
 
 ### PISRS: Register predpisov in Uradni list RS · `slovenia/national/acts`
 
-- Zadnje branje uradnega vira, s katerim je bil preverjen vsak predpis tukaj: **2026-12-19 05:19 UTC**.
+- Zadnje branje uradnega vira, s katerim je bil preverjen vsak predpis tukaj: **2026-12-20 05:16 UTC**.
 - Predpisi tukaj: 3 827; ažurni glede na vir: 3 815; pri viru spremenjeni po različici tukaj: 12; pri viru jih ni več: 0.
 - Z virom primerjano pri tem branju: 60 od 3 827 predpisov, ki so tukaj; drugi pri tem branju niso bili primerjani (glej opombo preverjanja).
 - Neobjavljeno: 36 (pri viru spremenjen po različici tukaj: 10, vir še ni objavil besedila: 2, nov pri viru, tukaj še ni objavljen: 23, začne veljati pozneje: 1); brez razloga: 0.
