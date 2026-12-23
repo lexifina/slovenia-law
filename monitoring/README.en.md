@@ -6,19 +6,20 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Slovenia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 05:18 UTC, PISRS: Register of regulations and the Uradni list RS: 67 addresses read; 0 added, 0 changed, 0 removed; no change; 36 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-23 05:18 UTC, PISRS: Register of regulations and the Uradni list RS: 67 addresses read; 0 added, 0 changed, 0 removed; no change; 36 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [PISRS: Register of regulations and the Uradni list RS](https://pisrs.si) | `ustava/`, `zakon/`, `uredba/`, `pravilnik/`, `sklep/` | daily | 2026-12-22 05:18 UTC | no change | watched: PISRS lists its whole register only through its developer API, which needs a key; this reads the interface behind its website, one request every 2 seconds |
+| [PISRS: Register of regulations and the Uradni list RS](https://pisrs.si) | `ustava/`, `zakon/`, `uredba/`, `pravilnik/`, `sklep/` | daily | 2026-12-23 05:18 UTC | no change | watched: PISRS lists its whole register only through its developer API, which needs a key; this reads the interface behind its website, one request every 2 seconds |
 | [Uradni list RS: the gazette's own site (uradni-list.si)](https://www.uradni-list.si) |  | — | — | — | closed source: it holds the issues to 28 February 2026; later issues are published on PISRS, read above |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-23 05:16](checks/2026-12.md#si-pisrs-20261223t051616z) | pisrs | 67 | 0 | 0 | 0 | 36 (0) | no change `publish-lag` | — |
 | [2026-12-22 05:16](checks/2026-12.md#si-pisrs-20261222t051600z) | pisrs | 67 | 0 | 0 | 0 | 36 (0) | no change `publish-lag` | — |
 | [2026-12-21 05:16](checks/2026-12.md#si-pisrs-20261221t051630z) | pisrs | 67 | 0 | 0 | 0 | 36 (0) | no change `publish-lag` | — |
 | [2026-12-20 05:14](checks/2026-12.md#si-pisrs-20261220t051400z) | pisrs | 67 | 0 | 0 | 0 | 36 (0) | no change `publish-lag` | — |
@@ -48,8 +49,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-26 05:23](checks/2026-11.md#si-pisrs-20261126t052333z) | pisrs | 83 | 0 | 0 | 0 | 18 (0) | no change `publish-lag` | — |
 | [2026-11-25 05:20](checks/2026-11.md#si-pisrs-20261125t052053z) | pisrs | 89 | 0 | 0 | 0 | 17 (0) | no change `publish-lag` | — |
 | [2026-11-24 05:44](checks/2026-11.md#si-pisrs-20261124t054419z) | pisrs | 82 | 0 | 0 | 0 | 14 (0) | no change `publish-lag` | — |
-| [2026-11-23 01:46](checks/2026-11.md#si-pisrs-20261123t014603z) | pisrs | 83 | 0 | 0 | 0 | 14 (0) | no change `publish-lag` | — |
-| [2026-11-23 01:42](checks/2026-11.md#si-pisrs-20261123t014214z) | pisrs | 89 | 0 | 0 | 0 | 12 (0) | no change `publish-lag` | — |
 
 ## Check it yourself
 
